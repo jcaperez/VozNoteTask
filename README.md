@@ -2,6 +2,8 @@
 
 App Android nativa para grabar notas de voz inteligentes. Graba, transcribe automaticamente con IA, extrae tareas y sincroniza con Google Tasks y Google Drive.
 
+[![Descargar APK](https://img.shields.io/github/v/release/jcaperez/VozNoteTask?label=Descargar%20APK&style=for-the-badge)](https://github.com/jcaperez/VozNoteTask/releases/latest/download/app-debug.apk)
+
 ## Funcionalidades
 
 **Grabacion**
