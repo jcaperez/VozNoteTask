@@ -99,4 +99,4 @@ Las API keys de Whisper y Claude se configuran dentro de la app en Settings.
 
 ## Licencia
 
-MIT
+Este proyecto esta licenciado bajo la GNU General Public License v3.0. Ver el archivo [LICENSE](LICENSE) para mas detalles.
