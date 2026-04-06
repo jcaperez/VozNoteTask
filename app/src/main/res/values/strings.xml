@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VozNote</string>
+
+    <!-- Notificaciones -->
+    <string name="notification_channel_name">VozNote Servicio</string>
+    <string name="notification_channel_description">Notificaciones del servicio de escucha y grabacion</string>
+    <string name="notification_listening">Escuchando triple-press…</string>
+    <string name="notification_recording">Grabando nota de voz…</string>
+    <string name="notification_stop_recording">Detener</string>
+    <string name="notification_start_recording">Grabar</string>
+    <string name="notification_tap_to_open">Toca para abrir VozNote</string>
+
+    <!-- Accesibilidad -->
+    <string name="accessibility_service_description">VozNote usa este servicio para detectar triple pulsacion del boton de volumen y activar la grabacion rapida de notas de voz, incluso con la pantalla apagada.</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">VozNote</string>
+    <string name="tile_tap_to_record">Toca para grabar</string>
+    <string name="tile_tap_to_stop">Toca para detener</string>
+    <string name="tile_recording">Grabando…</string>
+
+    <!-- Pantallas -->
+    <string name="home_title">Mis Notas</string>
+    <string name="home_empty">No hay notas de voz aun.\nToca el boton de microfono para grabar.</string>
+    <string name="recording_duration">Duracion</string>
+    <string name="recording_date">Fecha</string>
+
+    <!-- Permisos -->
+    <string name="permission_microphone_title">Permiso de microfono</string>
+    <string name="permission_microphone_rationale">VozNote necesita acceso al microfono para grabar notas de voz.</string>
+    <string name="permission_notification_title">Permiso de notificaciones</string>
+    <string name="permission_notification_rationale">VozNote necesita mostrar una notificacion mientras escucha el triple-press.</string>
+
+    <!-- General -->
+    <string name="action_delete">Eliminar</string>
+    <string name="action_settings">Configuracion</string>
+    <string name="action_start_service">Activar escucha</string>
+    <string name="action_stop_service">Desactivar escucha</string>
+</resources>

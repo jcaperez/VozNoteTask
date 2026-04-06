@@ -1,0 +1,37 @@
+# Build outputs
+/.gradle/
+/build/
+/app/build/
+/captures/
+
+# Local configuration (CONTAINS SECRETS - NEVER COMMIT)
+local.properties
+gradle.properties
+
+# Google Services
+google-services.json
+
+# Signing keys
+*.keystore
+*.jks
+*.pk8
+
+# Credentials and secrets
+**/credentials.json
+**/*secret*
+.env
+
+# IDE
+/.idea/
+*.iml
+.claude/
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.jsonl

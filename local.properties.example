@@ -1,0 +1,9 @@
+## Copy this file to local.properties and fill in your values
+## DO NOT commit local.properties to version control
+
+# Android SDK path
+sdk.dir=YOUR_SDK_PATH
+
+# Google OAuth credentials (from Google Cloud Console)
+google.client.id=YOUR_CLIENT_ID.apps.googleusercontent.com
+google.client.secret=GOCSPX-YOUR_SECRET
